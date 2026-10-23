@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-10-13",
+    "items": [
+      {
+        "focus": "Expanded filters, full-screen toggles, compact product lines",
+        "project": "IQ Select",
+        "type": "vercel",
+        "url": "https://iq-select-v2.vercel.app",
+        "version": 1
+      },
+      {
+        "focus": "v1 reference build",
+        "project": "IQ Select",
+        "type": "vercel",
+        "url": "https://iq-select-v1-reference-beta.vercel.app",
+        "version": 1
+      }
+    ]
+  },
+  {
     "date": "2026-10-08",
     "items": [
       {
@@ -134,6 +153,13 @@
         "project": "C1C Model Builder",
         "url": "https://claude.ai/code/artifact/6eff45dd-75c6-45a5-a945-716d4f86e17e",
         "version": 1
+      },
+      {
+        "focus": "Staging environment",
+        "project": "AQ Cloud",
+        "type": "browser",
+        "url": "https://app-stg.aq-fes.com",
+        "version": 1
       }
     ]
   },
@@ -149,12 +175,213 @@
     ]
   },
   {
+    "date": "2026-08-17",
+    "items": [
+      {
+        "focus": "AI Admin July prototype update",
+        "project": "C1C Model Builder",
+        "type": "browser",
+        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
+        "version": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-08-31",
+    "items": [
+      {
+        "focus": "Component library",
+        "project": "Storybook",
+        "type": "browser",
+        "url": "https://revalize.design/storybook",
+        "version": 1
+      },
+      {
+        "focus": "Component library source",
+        "project": "Storybook",
+        "type": "github",
+        "url": "https://github.com/revalizedesign/storybook",
+        "version": 1
+      }
+    ]
+  },
+  {
     "date": "2026-08-13",
     "items": [
       {
         "artifact": "AI Seller Density Fixes",
         "project": "C1C AI Seller",
         "url": "https://claude.ai/code/artifact/7543b48f-9747-4e0a-ab8f-3968aa60e312"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-16",
+    "items": [
+      {
+        "focus": "AI Admin July prototype",
+        "project": "C1C Model Builder",
+        "type": "browser",
+        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-07-23",
+    "items": [
+      {
+        "artifact": "AI Logic Builder",
+        "focus": "Updated PM prototype",
+        "project": "C1C Logic Items",
+        "type": "figma",
+        "url": "https://ardent-said-18931945.figma.site",
+        "version": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-06-23",
+    "items": [
+      {
+        "artifact": "AQ 3.0",
+        "focus": "Updated PM prototype",
+        "project": "AQ Cloud",
+        "type": "figma",
+        "url": "https://depth-emit-12184044.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "Attainia",
+        "focus": "PM prototype",
+        "project": "Attainia",
+        "type": "figma",
+        "url": "https://drone-italic-23750572.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "SpecPage",
+        "focus": "PM prototype",
+        "project": "SpecPage",
+        "type": "figma",
+        "url": "https://polo-asset-80771830.figma.site",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-06-05",
+    "items": [
+      {
+        "focus": "Design prototype",
+        "project": "C1C Model Builder",
+        "type": "prototype",
+        "url": "https://revalize.design/c1c-admin",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23",
+    "items": [
+      {
+        "artifact": "Sofon v1.3",
+        "focus": "PM prototype",
+        "project": "Sofon",
+        "type": "figma",
+        "url": "https://trice-marvel-96463234.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "IQ Select V2.1",
+        "focus": "Updated PM prototype",
+        "project": "IQ Select",
+        "type": "figma",
+        "url": "https://soft-chip-61381867.figma.site",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-03-23",
+    "items": [
+      {
+        "artifact": "IQ Select V1.0",
+        "focus": "Initial design prototype",
+        "project": "IQ Select",
+        "type": "figma",
+        "url": "https://book-sorted-01078054.figma.site",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-02-28",
+    "items": [
+      {
+        "focus": "IQ/PUMP-FLO architecture analysis",
+        "project": "IQ Select",
+        "type": "github",
+        "url": "https://github.com/revalize-intelliquip/FIQ-architecture/tree/main/2026-02-28-iq-pump-flo-analysis",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-02-20",
+    "items": [
+      {
+        "artifact": "Flow IQ - Selectors",
+        "focus": "Initial PM prototype",
+        "project": "IQ Select",
+        "type": "figma",
+        "url": "https://wad-snare-21030635.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "AQ - Medusa",
+        "focus": "Initial PM prototype",
+        "project": "AQ Cloud",
+        "type": "figma",
+        "url": "https://onyx-label-16837105.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "PRO.FILE",
+        "focus": "Initial PM prototype",
+        "project": "PRO.FILE",
+        "type": "figma",
+        "url": "https://swell-clone-64851530.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "AI Logic Builder",
+        "focus": "Initial PM prototype (WIP)",
+        "project": "C1C Logic Items",
+        "type": "figma",
+        "url": "https://ardent-said-18931945.figma.site",
+        "version": 1
+      },
+      {
+        "artifact": "Typhoon",
+        "focus": "Initial PM prototype",
+        "project": "LAI",
+        "type": "figma",
+        "url": "https://mining-bulb-75056100.figma.site",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-01-23",
+    "items": [
+      {
+        "artifact": "Piping System Designer",
+        "focus": "PM prototype",
+        "project": "PIPE-FLO",
+        "type": "figma",
+        "url": "https://move-pupil-49198393.figma.site",
+        "version": 1
       }
     ]
   }

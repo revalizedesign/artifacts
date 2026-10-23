@@ -172,8 +172,12 @@ h1 {
 .project-inactive {
   display: none;
 }
-.show-inactive .project-inactive {
+#projects.show-inactive .project-inactive {
   display: flex;
+  opacity: 0.5;
+}
+#days.show-inactive .project-inactive {
+  display: grid;
   opacity: 0.5;
 }
 .project-empty {

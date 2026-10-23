@@ -21,6 +21,10 @@
         "url": "https://revalize.design/c1c-admin"
       },
       {
+        "type": "browser",
+        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july"
+      },
+      {
         "type": "artifact",
         "updated": "2026-09-11",
         "url": "https://claude.ai/code/artifact/6eff45dd-75c6-45a5-a945-716d4f86e17e"
@@ -67,16 +71,7 @@
       },
       {
         "type": "figma",
-        "url": "https://wad-snare-21030635.figma.site"
-      },
-      {
-        "type": "figma",
         "url": "https://book-sorted-01078054.figma.site"
-      },
-      {
-        "type": "artifact",
-        "updated": "2026-09-08",
-        "url": "https://claude.ai/code/artifact/364a6241-c12a-4e24-a595-12b331593f2c"
       },
       {
         "type": "github",
@@ -89,24 +84,20 @@
       },
       {
         "type": "vercel",
-        "updated": "2026-10-08",
-        "url": "https://iqselect.vercel.app"
+        "updated": "2026-10-15",
+        "url": "https://iq-select-v2.vercel.app"
       }
     ],
     "aka": "Chimera, FIQ, FlowIQ, Fluid Handling Catalog, Intelliquip, IQS, PUMP-FLO",
     "name": "IQ Select",
-    "status": "yellow",
-    "summary": "Last UX engagement: Oct 8, 2026. Jonathan delivers revision updates for the Oct 15 turnkey release target. Future design work depends on parity-gap review and legacy capability planning."
+    "status": "green",
+    "summary": "Last UX engagement: Oct 15, 2026. v2 prototype completed and handed off for C1C embedding. Defines full-page IQS experience, customer entry flows, direct Configure paths, compact grouped filters, and dedicated performance editing."
   },
   {
     "links": [
       {
         "type": "prd",
         "url": "prd/aq-cloud.md"
-      },
-      {
-        "type": "figma",
-        "url": "https://onyx-label-16837105.figma.site"
       },
       {
         "type": "figma",
@@ -121,7 +112,7 @@
     "aka": "AQ, AQ 3.0, AutoQuotes, Medusa",
     "name": "AQ Cloud",
     "status": "yellow",
-    "summary": "Last UX engagement: Sep 3, 2026. Browser-native AutoQuotes replacement focused on catalog, project, and quoting workflows. Future design work depends on roadmap execution and requests from Jessica Boquist."
+    "summary": "Last UX engagement: Sep 3, 2026. Browser-native replacement for AutoQuotes desktop focused on catalog, project, and quoting workflows. Future design work depends on roadmap execution and requests from Jessica Boquist."
   },
   {
     "inactive": true,
@@ -147,6 +138,10 @@
       {
         "type": "prd",
         "url": "prd/attainia.md"
+      },
+      {
+        "type": "figma",
+        "url": "https://drone-italic-23750572.figma.site"
       }
     ],
     "aka": "AI Project Create, Attainia",
@@ -179,9 +174,13 @@
       {
         "type": "prd",
         "url": "prd/pipe-flo.md"
+      },
+      {
+        "type": "figma",
+        "url": "https://move-pupil-49198393.figma.site"
       }
     ],
-    "aka": "Flowzilla, Hydra, PIPE-FLO Connect",
+    "aka": "Flowzilla, Hydra, PIPE-FLO Connect, Piping System Designer",
     "name": "PIPE-FLO",
     "status": "green",
     "summary": "Last UX engagement: Q1 2026. Connect approaches Oct 30 GA. UX involvement is most likely after launch feedback, desktop migration friction, and AI-assisted modeling workflows surface usability gaps.",
@@ -204,6 +203,20 @@
     "status": "green",
     "summary": "Last UX engagement: Q1 2026. SpecPage 2.0 launch and migration are underway. Future UX engagement will likely focus on compliance, supplier workflows, migration tooling, and AI-assisted formulation.",
     "updated": "2026-02-23"
+  },
+  {
+    "inactive": true,
+    "links": [
+      {"type": "prd"},
+      {
+        "type": "figma",
+        "url": "https://trice-marvel-96463234.figma.site"
+      }
+    ],
+    "name": "Sofon",
+    "status": "green",
+    "summary": "Last UX engagement: May 2026.",
+    "updated": "2026-05-23"
   },
   {
     "inactive": true,

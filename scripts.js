@@ -58,16 +58,18 @@ const createProject = p => {
   })
 }
 
+const inactive = new Set()
+
 const createDay = (parent, d) =>
   d.items.forEach((item, i) => {
-    const row = add(parent, 'div', 'row')
+    const row = add(parent, 'div', 'row' + (inactive.has(item.project) ? ' project-inactive' : ''))
     add(row, 'span', 'row-date', i ? '' : dayjs(d.date).format('ddd D'))
     add(row, 'span', 'row-project', item.project)
     add(row, 'span', 'row-focus', item.focus || item.artifact || '')
     add(row, 'span', 'row-version', item.version ? `v${item.version}` : '')
     const a = add(row, 'a', 'row-action')
     a.href = item.url
-    const [icon, label] = item.type === 'vercel' ? ['fa-solid fa-triangle', 'View prototype'] : ['fa-brands fa-claude', 'View artifact']
+    const [icon, label] = linkTypes[item.type || 'artifact'] || ['fa-solid fa-link', item.type]
     add(a, 'i', icon)
     add(a, 'span', null, label)
   })
@@ -106,8 +108,12 @@ document.querySelector('header').addEventListener('click', e => {
 
 g('showInactive').addEventListener('change', e => {
   g('projects').classList.toggle('show-inactive', e.target.checked)
+  g('days').classList.toggle('show-inactive', e.target.checked)
 })
 
 const load = file => fetch(`./${file}.json`).then(r => r.json())
-load('work').then(ps => ps.sort((a, b) => latestOf(b).localeCompare(latestOf(a))).forEach(createProject)).catch(console.error)
-load('days').then(ds => renderDays(ds.sort((a, b) => b.date.localeCompare(a.date)))).catch(console.error)
+Promise.all([load('work'), load('days')]).then(([ps, ds]) => {
+  ps.filter(p => p.inactive).forEach(p => inactive.add(p.name))
+  ps.sort((a, b) => latestOf(b).localeCompare(latestOf(a))).forEach(createProject)
+  renderDays(ds.sort((a, b) => b.date.localeCompare(a.date)))
+}).catch(console.error)
