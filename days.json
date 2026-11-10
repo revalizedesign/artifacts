@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-11-06",
+    "items": [
+      {
+        "artifact": "Configure One Pricing Steps",
+        "focus": "Step-by-step pricing workflow",
+        "project": "C1C AI Pricing",
+        "url": "https://claude.ai/artifact/LfBwzV44Bh9uxx6WbyPsLV",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "items": [
+      {
+        "artifact": "C1C Pricing Bets 2027",
+        "focus": "Pricing strategy & roadmap",
+        "project": "C1C AI Pricing",
+        "url": "https://claude.ai/artifact/So1e5aXs9UHv3jdyp1RbSv",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "items": [
+      {
+        "artifact": "C1C AI Pricing Pathways",
+        "focus": "Pricing workflow exploration",
+        "project": "C1C AI Pricing",
+        "url": "https://claude.ai/artifact/M6ZnuwxrDLwWVyVoNY83hf",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "items": [
+      {
+        "artifact": "IQ Select v2, Revised",
+        "focus": "Revised v2 prototype",
+        "project": "IQ Select",
+        "url": "https://claude.ai/artifact/EM2HvKFv9B9o4qBBmxfMML",
+        "version": 1
+      }
+    ]
+  },
+  {
     "date": "2026-10-13",
     "items": [
       {
@@ -19,6 +67,32 @@
     ]
   },
   {
+    "date": "2026-10-12",
+    "items": [
+      {
+        "artifact": "IQS in C1 — Design Marching Orders",
+        "focus": "Embedding strategy & handoff",
+        "project": "IQ Select",
+        "url": "https://claude.ai/artifact/3NqPhPdsKhkBboLMQYLXbT",
+        "version": 1
+      },
+      {
+        "artifact": "Intelliquip Select, Expanded",
+        "focus": "Expanded selector prototype",
+        "project": "IQ Select",
+        "url": "https://claude.ai/artifact/2wQ6Rb6J6wzGMtW98kHbGF",
+        "version": 1
+      },
+      {
+        "artifact": "What is the design process in 2027?",
+        "focus": "Design & AI collaboration model",
+        "project": "Design Process 2027",
+        "url": "https://claude.ai/artifact/2JY6V6cs4P6AmJjrXqtodZ",
+        "version": 1
+      }
+    ]
+  },
+  {
     "date": "2026-10-08",
     "items": [
       {
@@ -26,6 +100,13 @@
         "focus": "Help navigation & admin alignment",
         "project": "In-App Support",
         "url": "https://claude.ai/artifact/EinQ52nXSb7V3Drb8EQHZX",
+        "version": 1
+      },
+      {
+        "artifact": "In-App Help Alignment",
+        "focus": "Help navigation prototype",
+        "project": "In-App Support",
+        "url": "https://claude.ai/artifact/97UPJGtHsnDHVs34ZyftY3",
         "version": 1
       }
     ]
@@ -38,6 +119,18 @@
         "focus": "Legacy field inventory & release plan",
         "project": "IQ Select",
         "url": "https://claude.ai/artifact/XjvnwoL5NimMA5UdhEg7rf",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-09-16",
+    "items": [
+      {
+        "artifact": "Intelliquip Select",
+        "focus": "Initial selector prototype",
+        "project": "IQ Select",
+        "url": "https://claude.ai/artifact/2ZSNHV4RrbVruAYLsRc7Y3",
         "version": 1
       }
     ]
@@ -77,7 +170,7 @@
     "date": "2026-09-09",
     "items": [
       {
-        "focus": "Jonathan & Matt’s collaboration",
+        "focus": "Jonathan & Matt's collaboration",
         "project": "Intelliquip Select",
         "type": "vercel",
         "url": "https://iqselect.vercel.app",
@@ -136,7 +229,7 @@
     "date": "2026-09-04",
     "items": [
       {
-        "focus": "Jonathan’s new version",
+        "focus": "Jonathan's new version",
         "project": "Intelliquip Select",
         "type": "vercel",
         "url": "https://iqselect.vercel.app",
@@ -175,20 +268,15 @@
     ]
   },
   {
-    "date": "2026-08-17",
-    "items": [
-      {
-        "focus": "AI Admin July prototype update",
-        "project": "C1C Model Builder",
-        "type": "browser",
-        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
-        "version": 2
-      }
-    ]
-  },
-  {
     "date": "2026-08-31",
     "items": [
+      {
+        "artifact": "August on AI Seller",
+        "focus": "Monthly design summary",
+        "project": "C1C AI Seller",
+        "url": "https://claude.ai/artifact/93fh5repNmhDRFebuV9xjg",
+        "version": 1
+      },
       {
         "focus": "Component library",
         "project": "Storybook",
@@ -206,24 +294,24 @@
     ]
   },
   {
+    "date": "2026-08-17",
+    "items": [
+      {
+        "focus": "AI Admin July prototype update",
+        "project": "C1C Model Builder",
+        "type": "browser",
+        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
+        "version": 2
+      }
+    ]
+  },
+  {
     "date": "2026-08-13",
     "items": [
       {
         "artifact": "AI Seller Density Fixes",
         "project": "C1C AI Seller",
         "url": "https://claude.ai/code/artifact/7543b48f-9747-4e0a-ab8f-3968aa60e312"
-      }
-    ]
-  },
-  {
-    "date": "2026-07-16",
-    "items": [
-      {
-        "focus": "AI Admin July prototype",
-        "project": "C1C Model Builder",
-        "type": "browser",
-        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
-        "version": 1
       }
     ]
   },
@@ -237,6 +325,18 @@
         "type": "figma",
         "url": "https://ardent-said-18931945.figma.site",
         "version": 2
+      }
+    ]
+  },
+  {
+    "date": "2026-07-16",
+    "items": [
+      {
+        "focus": "AI Admin July prototype",
+        "project": "C1C Model Builder",
+        "type": "browser",
+        "url": "https://revalize.design/storybook/?path=/story/products-configure-one--ai-admin-july",
+        "version": 1
       }
     ]
   },

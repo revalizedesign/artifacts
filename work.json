@@ -8,9 +8,35 @@
         "url": "https://claude.ai/artifact/EinQ52nXSb7V3Drb8EQHZX"
       }
     ],
+    "aka": "In-App Help",
     "name": "In-App Support",
     "status": "yellow",
     "summary": "Last UX engagement: Oct 8, 2026. Visual summary created from product team alignment meeting. Amending with existing navigation references and design recommendations before distributing to stakeholders."
+  },
+  {
+    "links": [
+      {"type": "prd"},
+      {
+        "type": "artifact",
+        "updated": "2026-11-06",
+        "url": "https://claude.ai/artifact/LfBwzV44Bh9uxx6WbyPsLV"
+      }
+    ],
+    "name": "C1C AI Pricing",
+    "status": "yellow",
+    "summary": "Last UX engagement: Nov 6, 2026. Exploring pricing workflows, routing logic, and insight surfaces for Configure One."
+  },
+  {
+    "links": [
+      {
+        "type": "artifact",
+        "updated": "2026-10-12",
+        "url": "https://claude.ai/artifact/2JY6V6cs4P6AmJjrXqtodZ"
+      }
+    ],
+    "name": "Design Process 2027",
+    "status": "green",
+    "summary": "Last UX engagement: Oct 12, 2026. Internal exploration of how design and AI collaboration scales across Revalize products."
   },
   {
     "links": [
