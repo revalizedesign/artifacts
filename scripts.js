@@ -67,11 +67,12 @@ const createDay = (parent, d) =>
     add(row, 'span', 'row-project', item.project)
     add(row, 'span', 'row-focus', item.focus || item.artifact || '')
     add(row, 'span', 'row-version', item.version ? `v${item.version}` : '')
-    const a = add(row, 'a', 'row-action')
-    a.href = item.url
+    const tag = item.url ? 'a' : 'span'
+    const action = add(row, tag, 'row-action' + (item.url ? '' : ' project-link-disabled'))
+    if (item.url) action.href = item.url
     const [icon, label] = linkTypes[item.type || 'artifact'] || ['fa-solid fa-link', item.type]
-    add(a, 'i', icon)
-    add(a, 'span', null, label)
+    add(action, 'i', icon)
+    add(action, 'span', null, label)
   })
 
 const renderDays = days => {

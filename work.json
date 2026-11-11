@@ -15,6 +15,15 @@
   },
   {
     "links": [
+      {"type": "artifact"}
+    ],
+    "name": "C1C AI Analytics",
+    "status": "yellow",
+    "summary": "Last UX engagement: Oct 26, 2026. Platform dashboard tracking AI model builder ROI — builds completed, hours saved, and value created.",
+    "updated": "2026-10-26"
+  },
+  {
+    "links": [
       {"type": "prd"},
       {
         "type": "artifact",
