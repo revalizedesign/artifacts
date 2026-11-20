@@ -12,4 +12,7 @@ No phases defined, yet
 4. In-App Support card ✓
 5. Sofon card and the days back to January ✓
 6. Pricing links and new cards ✓
-7. C1C AI Analytics card: a card from the October 26 HTML file, which has no artifact link
+7. C1C AI Analytics card ✓
+8. Globals in Model Builder ✓
+9. Sensitive info audit ✓
+10. Make the seven shared artifacts that name customers invite only ✓

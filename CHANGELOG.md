@@ -1,5 +1,15 @@
 # Changelog
 
+## November 20, 2026
+
+- Globals in Model Builder: the November 18 artifact takes the artifact link on the C1C Model Builder card and joins the days
+- Sensitive info audit: the public repo text and every linked artifact checked for customer info
+- Seven linked artifacts made invite only by Matt, so the tracker’s links to them stay up
+
+## November 11, 2026
+
+- C1C AI Analytics card: a card from the October 26 HTML file, which has no artifact link
+
 ## November 10, 2026
 
 - Pricing links and new cards: C1C AI Pricing and Design Process 2027, In-App Support updated, and ten artifacts in the days, from August 31 to November 6
