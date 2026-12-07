@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "artifact": "Hello, Code Layer",
+        "focus": "Artifact embed test for Figma",
+        "project": "Design Process 2027",
+        "url": "https://claude.ai/artifact/ECzRzXs2HjBkjkzoXDTET4",
+        "version": 1
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "items": [
+      {
+        "artifact": "Unified Agentic Experience",
+        "focus": "One conversation, seven stops",
+        "project": "Unified Agentic Experience",
+        "url": "https://claude.ai/artifact/95uBzGMvr3NnyMkRcspEtL",
+        "version": 1
+      }
+    ]
+  },
+  {
     "date": "2026-11-18",
     "items": [
       {

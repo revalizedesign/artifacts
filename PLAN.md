@@ -16,3 +16,5 @@ No phases defined, yet
 8. Globals in Model Builder ✓
 9. Sensitive info audit ✓
 10. Make the seven shared artifacts that name customers invite only ✓
+11. Unified Agentic Experience card ✓
+12. Hello, Code Layer in the days ✓
